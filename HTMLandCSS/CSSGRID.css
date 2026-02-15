@@ -1,0 +1,5 @@
+#grid {
+ display: grid;
+ grid-template-columns: repeat(4, 10px [col-start] 250px [col-end]) 10px;
+ grid-template-rows: [start mashead] 3em [content] minmax(3em, 100%) 80% [footer] 2em [stop end];
+}
